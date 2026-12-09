@@ -104,6 +104,7 @@ p { margin: 0 0 14px; line-height: 1.65; }
 ul { margin: 0; padding-left: 1.15rem; list-style-type: square; }
 li { margin-bottom: 10px; }
 .note { color: var(--muted); font-size: 0.95rem; }
+.muted { color: var(--muted); font-size: 0.95rem; }
 
 /* News */
 .compact-list li { margin-bottom: 7px; }
